@@ -7,8 +7,8 @@ import {
   getTeethInRange,
   teethData,
   type Tooth,
-} from "../lib/teeth";
-import type { TeethSelectorProps, TeethSelectorState } from "../lib/types";
+} from "@lib/teeth";
+import type { TeethSelectorProps, TeethSelectorState } from "@lib/types";
 
 /* -------------------------------------------------------------------------------------------------
  * Selection Reducer
