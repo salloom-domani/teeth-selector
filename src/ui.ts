@@ -3,8 +3,8 @@ export {
   TeethSelector,
   TeethChart,
   useTeethSelectorContext,
-} from "@components/teeth-selector";
-export { TeethPreview } from "@components/teeth-preview";
+} from "./components/teeth-selector";
+export { TeethPreview } from "./components/teeth-preview";
 
 // Component Types
 export type {
@@ -15,4 +15,4 @@ export type {
   TeethPreviewProps,
   ToothRenderProps,
   BridgeRenderProps,
-} from "@lib/types";
+} from "./lib/types";

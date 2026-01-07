@@ -6,7 +6,7 @@ export {
   parseTeethSelection,
   formatTeethSelection,
   sameSide,
-} from "@lib/teeth";
+} from "./lib/teeth";
 
 // Types
-export type { Tooth } from "@lib/teeth";
+export type { Tooth } from "./lib/teeth";

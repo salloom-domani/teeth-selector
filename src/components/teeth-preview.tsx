@@ -2,8 +2,8 @@
 
 import * as React from "react";
 
-import { parseTeethSelection, teethData } from "@lib/teeth";
-import type { TeethPreviewProps } from "@lib/types";
+import { parseTeethSelection, teethData } from "../lib/teeth";
+import type { TeethPreviewProps } from "../lib/types";
 
 /* -------------------------------------------------------------------------------------------------
  * TeethPreview Component
